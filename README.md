@@ -1,5 +1,6 @@
 # AI SQL Query Explainer — Frontend
 
+[![CI](https://github.com/Ru-Rus/sql-query-explainer-frontend/actions/workflows/ci.yml/badge.svg)](https://github.com/Ru-Rus/sql-query-explainer-frontend/actions/workflows/ci.yml)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
